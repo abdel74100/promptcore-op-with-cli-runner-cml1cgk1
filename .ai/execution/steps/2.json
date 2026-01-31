@@ -1,0 +1,15 @@
+{
+  "id": 2,
+  "timestamp": "2026-01-30T20:46:01.550Z",
+  "success": true,
+  "output": "Let me use npm install instead:",
+  "usage": {
+    "inputTokens": 61860,
+    "outputTokens": 948,
+    "totalTokens": 62808,
+    "cost": 0.1998
+  },
+  "duration": 70576,
+  "files": [],
+  "metadata": {}
+}

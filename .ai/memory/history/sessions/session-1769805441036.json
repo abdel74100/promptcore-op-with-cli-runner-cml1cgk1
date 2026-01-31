@@ -1,0 +1,15 @@
+{
+  "id": "session-1769805441036",
+  "startedAt": "2026-01-30T20:37:21.036Z",
+  "status": "completed",
+  "events": [],
+  "endedAt": "2026-01-31T04:45:42.605Z",
+  "summary": {
+    "status": "completed",
+    "tasksCompleted": 85,
+    "tasksFailed": 0,
+    "totalTokens": 16798669,
+    "totalCost": 60.82873499999998,
+    "duration": 29301573
+  }
+}

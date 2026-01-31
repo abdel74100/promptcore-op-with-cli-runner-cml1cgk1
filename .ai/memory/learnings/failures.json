@@ -1,0 +1,114 @@
+[
+  {
+    "id": "1769809545550-m5ok91eto",
+    "skill": "developer",
+    "taskType": "setup",
+    "taskDescription": "Implement Vendors module with KYC status and onboarding flow",
+    "error": {
+      "message": "Step did not complete successfully",
+      "type": "Error",
+      "stack": "Error: Step did not complete successfully\n    at Executor.executeStep (/app/node_modules/@abdel74100/prompt-cursor-bundle/src/orchestrator/executor.js:111:57)\n    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)\n    at async AutonomousOrchestrator.run (/app/node_modules/@abdel74100/prompt-cursor-bundle/src/orchestrator/autonomous.js:348:24)\n    at async autoRunCommand (/app/node_modules/@abdel74100/prompt-cursor-bundle/src/commands/auto-run.js:283:34)\n    at async Command.<anonymous> (/app/node_modules/@abdel74100/prompt-cursor-bundle/bin/cli.js:82:5)"
+    },
+    "timestamp": "30/01/2026 21:45",
+    "context": {
+      "stepId": 19,
+      "phase": "setup"
+    }
+  },
+  {
+    "id": "1769813165620-tyh68jiex",
+    "skill": "developer",
+    "taskType": "setup",
+    "taskDescription": "Build cart and checkout flow with Stripe Elements",
+    "error": {
+      "message": "Step did not complete successfully",
+      "type": "Error",
+      "stack": "Error: Step did not complete successfully\n    at Executor.executeStep (/app/node_modules/@abdel74100/prompt-cursor-bundle/src/orchestrator/executor.js:111:57)\n    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)\n    at async AutonomousOrchestrator.run (/app/node_modules/@abdel74100/prompt-cursor-bundle/src/orchestrator/autonomous.js:348:24)\n    at async autoRunCommand (/app/node_modules/@abdel74100/prompt-cursor-bundle/src/commands/auto-run.js:283:34)\n    at async Command.<anonymous> (/app/node_modules/@abdel74100/prompt-cursor-bundle/bin/cli.js:82:5)"
+    },
+    "timestamp": "30/01/2026 22:46",
+    "context": {
+      "stepId": 30,
+      "phase": "setup"
+    }
+  },
+  {
+    "id": "1769817102706-dfygz505q",
+    "skill": "developer",
+    "taskType": "core",
+    "taskDescription": "Create categories module for product organization",
+    "error": {
+      "message": "Step did not complete successfully",
+      "type": "Error",
+      "stack": "Error: Step did not complete successfully\n    at Executor.executeStep (/app/node_modules/@abdel74100/prompt-cursor-bundle/src/orchestrator/executor.js:111:57)\n    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)\n    at async AutonomousOrchestrator.run (/app/node_modules/@abdel74100/prompt-cursor-bundle/src/orchestrator/autonomous.js:348:24)\n    at async autoRunCommand (/app/node_modules/@abdel74100/prompt-cursor-bundle/src/commands/auto-run.js:283:34)\n    at async Command.<anonymous> (/app/node_modules/@abdel74100/prompt-cursor-bundle/bin/cli.js:82:5)"
+    },
+    "timestamp": "30/01/2026 23:51",
+    "context": {
+      "stepId": 45,
+      "phase": "core"
+    }
+  },
+  {
+    "id": "1769819167065-ufsaixyue",
+    "skill": "developer",
+    "taskType": "core",
+    "taskDescription": "Add global exception filter and error handling",
+    "error": {
+      "message": "Step did not complete successfully",
+      "type": "Error",
+      "stack": "Error: Step did not complete successfully\n    at Executor.executeStep (/app/node_modules/@abdel74100/prompt-cursor-bundle/src/orchestrator/executor.js:111:57)\n    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)\n    at async AutonomousOrchestrator.run (/app/node_modules/@abdel74100/prompt-cursor-bundle/src/orchestrator/autonomous.js:348:24)\n    at async autoRunCommand (/app/node_modules/@abdel74100/prompt-cursor-bundle/src/commands/auto-run.js:283:34)\n    at async Command.<anonymous> (/app/node_modules/@abdel74100/prompt-cursor-bundle/bin/cli.js:82:5)"
+    },
+    "timestamp": "31/01/2026 00:26",
+    "context": {
+      "stepId": 53,
+      "phase": "core"
+    }
+  },
+  {
+    "id": "1769822546636-lg4he753y",
+    "skill": "tester",
+    "taskType": "core",
+    "taskDescription": "Write unit tests for orders service with mocked dependencies",
+    "error": {
+      "message": "Step did not complete successfully",
+      "type": "Error",
+      "stack": "Error: Step did not complete successfully\n    at Executor.executeStep (/app/node_modules/@abdel74100/prompt-cursor-bundle/src/orchestrator/executor.js:111:57)\n    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)\n    at async AutonomousOrchestrator.run (/app/node_modules/@abdel74100/prompt-cursor-bundle/src/orchestrator/autonomous.js:348:24)\n    at async autoRunCommand (/app/node_modules/@abdel74100/prompt-cursor-bundle/src/commands/auto-run.js:283:34)\n    at async Command.<anonymous> (/app/node_modules/@abdel74100/prompt-cursor-bundle/bin/cli.js:82:5)"
+    },
+    "timestamp": "31/01/2026 01:22",
+    "context": {
+      "stepId": 57,
+      "phase": "core"
+    }
+  },
+  {
+    "id": "1769826565767-bq7f70hnb",
+    "skill": "developer",
+    "taskType": "core",
+    "taskDescription": "Implement CheckoutModule with Stripe PaymentIntent creation",
+    "error": {
+      "message": "Step did not complete successfully",
+      "type": "Error",
+      "stack": "Error: Step did not complete successfully\n    at Executor.executeStep (/app/node_modules/@abdel74100/prompt-cursor-bundle/src/orchestrator/executor.js:111:57)\n    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)\n    at async AutonomousOrchestrator.run (/app/node_modules/@abdel74100/prompt-cursor-bundle/src/orchestrator/autonomous.js:348:24)\n    at async autoRunCommand (/app/node_modules/@abdel74100/prompt-cursor-bundle/src/commands/auto-run.js:283:34)\n    at async Command.<anonymous> (/app/node_modules/@abdel74100/prompt-cursor-bundle/bin/cli.js:82:5)"
+    },
+    "timestamp": "31/01/2026 02:29",
+    "context": {
+      "stepId": 71,
+      "phase": "core"
+    }
+  },
+  {
+    "id": "1769830741978-ge9qb4s2z",
+    "skill": "reviewer",
+    "taskType": "core",
+    "taskDescription": "Review API architecture and module integration",
+    "error": {
+      "message": "Step did not complete successfully",
+      "type": "Error",
+      "stack": "Error: Step did not complete successfully\n    at Executor.executeStep (/app/node_modules/@abdel74100/prompt-cursor-bundle/src/orchestrator/executor.js:111:57)\n    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)\n    at async AutonomousOrchestrator.run (/app/node_modules/@abdel74100/prompt-cursor-bundle/src/orchestrator/autonomous.js:348:24)\n    at async autoRunCommand (/app/node_modules/@abdel74100/prompt-cursor-bundle/src/commands/auto-run.js:283:34)\n    at async Command.<anonymous> (/app/node_modules/@abdel74100/prompt-cursor-bundle/bin/cli.js:82:5)"
+    },
+    "timestamp": "31/01/2026 03:39",
+    "context": {
+      "stepId": 79,
+      "phase": "core"
+    }
+  }
+]

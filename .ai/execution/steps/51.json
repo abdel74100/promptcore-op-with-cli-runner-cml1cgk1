@@ -1,0 +1,15 @@
+{
+  "id": 51,
+  "timestamp": "2026-01-31T00:15:30.524Z",
+  "success": true,
+  "output": "Let me search for any existing processor files:",
+  "usage": {
+    "inputTokens": 80912,
+    "outputTokens": 1521,
+    "totalTokens": 82433,
+    "cost": 0.265551
+  },
+  "duration": 46152,
+  "files": [],
+  "metadata": {}
+}

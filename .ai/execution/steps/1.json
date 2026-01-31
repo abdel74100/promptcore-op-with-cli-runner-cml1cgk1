@@ -1,0 +1,15 @@
+{
+  "id": 1,
+  "timestamp": "2026-01-30T20:43:35.258Z",
+  "success": true,
+  "output": "Let me verify that the TypeScript configuration compiles correctly:",
+  "usage": {
+    "inputTokens": 49481,
+    "outputTokens": 6359,
+    "totalTokens": 55840,
+    "cost": 0.243828
+  },
+  "duration": 101904,
+  "files": [],
+  "metadata": {}
+}

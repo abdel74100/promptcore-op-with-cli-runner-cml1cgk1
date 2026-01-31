@@ -1,0 +1,15 @@
+{
+  "id": 56,
+  "timestamp": "2026-01-31T00:47:12.369Z",
+  "success": true,
+  "output": "Let me use npm to run the test from the apps/api directory:",
+  "usage": {
+    "inputTokens": 256625,
+    "outputTokens": 16730,
+    "totalTokens": 273355,
+    "cost": 1.020825
+  },
+  "duration": 176866,
+  "files": [],
+  "metadata": {}
+}

@@ -1,0 +1,22 @@
+// This schema file is a reference to the shared database schema
+// The actual schema is maintained in packages/database/prisma/schema.prisma
+// 
+// To work with the database:
+// - cd to packages/database
+// - Run: npm run db:generate
+// - Run: npm run db:push or npm run db:migrate
+//
+// This file exists only for IDE support and to indicate where the schema is located
+
+generator client {
+  provider = "prisma-client-js"
+  output   = "../../node_modules/@ecommerce/database/generated/client"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+// The actual schema is in packages/database/prisma/schema.prisma
+// Import types from @ecommerce/database instead

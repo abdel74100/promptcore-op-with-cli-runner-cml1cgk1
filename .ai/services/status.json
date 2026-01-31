@@ -1,0 +1,197 @@
+{
+  "configured": [
+    {
+      "serviceName": "redis",
+      "displayName": "Redis Cache",
+      "mode": "production",
+      "isConfigured": true,
+      "missingVars": [],
+      "fallbackPath": "/data/promptcore/cml1cgk1s0000n8xfg4bakex6",
+      "fallbackDescription": "In-memory Map cache (data lost on restart)",
+      "operationCount": 0,
+      "warningsCount": 0
+    },
+    {
+      "serviceName": "database",
+      "displayName": "Database",
+      "mode": "production",
+      "isConfigured": true,
+      "missingVars": [],
+      "fallbackPath": "/data/promptcore/cml1cgk1s0000n8xfg4bakex6/.fallback/data",
+      "fallbackDescription": "SQLite local database in ./.data/local.db",
+      "operationCount": 0,
+      "warningsCount": 0
+    }
+  ],
+  "fallback": [
+    {
+      "serviceName": "s3",
+      "displayName": "S3 Storage",
+      "mode": "fallback",
+      "isConfigured": false,
+      "missingVars": [
+        "AWS_S3_BUCKET",
+        "AWS_ACCESS_KEY_ID",
+        "AWS_SECRET_ACCESS_KEY"
+      ],
+      "fallbackPath": "/data/promptcore/cml1cgk1s0000n8xfg4bakex6/uploads",
+      "fallbackDescription": "Local filesystem storage in ./uploads/",
+      "operationCount": 0,
+      "warningsCount": 0
+    },
+    {
+      "serviceName": "stripe",
+      "displayName": "Stripe Payments",
+      "mode": "fallback",
+      "isConfigured": false,
+      "missingVars": [
+        "STRIPE_SECRET_KEY"
+      ],
+      "fallbackPath": "/data/promptcore/cml1cgk1s0000n8xfg4bakex6/.fallback/payments",
+      "fallbackDescription": "Mock transactions saved to ./payments/",
+      "operationCount": 0,
+      "warningsCount": 0
+    },
+    {
+      "serviceName": "email",
+      "displayName": "Email Service",
+      "mode": "fallback",
+      "isConfigured": false,
+      "missingVars": [
+        "SENDGRID_API_KEY"
+      ],
+      "fallbackPath": "/data/promptcore/cml1cgk1s0000n8xfg4bakex6/.fallback/emails",
+      "fallbackDescription": "Emails saved as HTML files in ./emails/",
+      "operationCount": 0,
+      "warningsCount": 0
+    },
+    {
+      "serviceName": "search",
+      "displayName": "Elasticsearch",
+      "mode": "fallback",
+      "isConfigured": false,
+      "missingVars": [
+        "ELASTIC_URL"
+      ],
+      "fallbackPath": "/data/promptcore/cml1cgk1s0000n8xfg4bakex6",
+      "fallbackDescription": "In-memory array search with filter/includes",
+      "operationCount": 0,
+      "warningsCount": 0
+    },
+    {
+      "serviceName": "queue",
+      "displayName": "Message Queue",
+      "mode": "fallback",
+      "isConfigured": false,
+      "missingVars": [
+        "QUEUE_URL"
+      ],
+      "fallbackPath": "/data/promptcore/cml1cgk1s0000n8xfg4bakex6/.fallback/queues",
+      "fallbackDescription": "File-based queue in ./queues/",
+      "operationCount": 0,
+      "warningsCount": 0
+    }
+  ],
+  "totalServices": 7,
+  "configuredCount": 2,
+  "fallbackCount": 5,
+  "savedAt": "2026-01-31T04:45:42.610Z",
+  "services": {
+    "s3": {
+      "serviceName": "s3",
+      "displayName": "S3 Storage",
+      "mode": "fallback",
+      "isConfigured": false,
+      "missingVars": [
+        "AWS_S3_BUCKET",
+        "AWS_ACCESS_KEY_ID",
+        "AWS_SECRET_ACCESS_KEY"
+      ],
+      "fallbackPath": "/data/promptcore/cml1cgk1s0000n8xfg4bakex6/uploads",
+      "fallbackDescription": "Local filesystem storage in ./uploads/",
+      "operationCount": 0,
+      "warningsCount": 0,
+      "warnings": []
+    },
+    "stripe": {
+      "serviceName": "stripe",
+      "displayName": "Stripe Payments",
+      "mode": "fallback",
+      "isConfigured": false,
+      "missingVars": [
+        "STRIPE_SECRET_KEY"
+      ],
+      "fallbackPath": "/data/promptcore/cml1cgk1s0000n8xfg4bakex6/.fallback/payments",
+      "fallbackDescription": "Mock transactions saved to ./payments/",
+      "operationCount": 0,
+      "warningsCount": 0,
+      "warnings": []
+    },
+    "email": {
+      "serviceName": "email",
+      "displayName": "Email Service",
+      "mode": "fallback",
+      "isConfigured": false,
+      "missingVars": [
+        "SENDGRID_API_KEY"
+      ],
+      "fallbackPath": "/data/promptcore/cml1cgk1s0000n8xfg4bakex6/.fallback/emails",
+      "fallbackDescription": "Emails saved as HTML files in ./emails/",
+      "operationCount": 0,
+      "warningsCount": 0,
+      "warnings": []
+    },
+    "redis": {
+      "serviceName": "redis",
+      "displayName": "Redis Cache",
+      "mode": "production",
+      "isConfigured": true,
+      "missingVars": [],
+      "fallbackPath": "/data/promptcore/cml1cgk1s0000n8xfg4bakex6",
+      "fallbackDescription": "In-memory Map cache (data lost on restart)",
+      "operationCount": 0,
+      "warningsCount": 0,
+      "warnings": []
+    },
+    "search": {
+      "serviceName": "search",
+      "displayName": "Elasticsearch",
+      "mode": "fallback",
+      "isConfigured": false,
+      "missingVars": [
+        "ELASTIC_URL"
+      ],
+      "fallbackPath": "/data/promptcore/cml1cgk1s0000n8xfg4bakex6",
+      "fallbackDescription": "In-memory array search with filter/includes",
+      "operationCount": 0,
+      "warningsCount": 0,
+      "warnings": []
+    },
+    "database": {
+      "serviceName": "database",
+      "displayName": "Database",
+      "mode": "production",
+      "isConfigured": true,
+      "missingVars": [],
+      "fallbackPath": "/data/promptcore/cml1cgk1s0000n8xfg4bakex6/.fallback/data",
+      "fallbackDescription": "SQLite local database in ./.data/local.db",
+      "operationCount": 0,
+      "warningsCount": 0,
+      "warnings": []
+    },
+    "queue": {
+      "serviceName": "queue",
+      "displayName": "Message Queue",
+      "mode": "fallback",
+      "isConfigured": false,
+      "missingVars": [
+        "QUEUE_URL"
+      ],
+      "fallbackPath": "/data/promptcore/cml1cgk1s0000n8xfg4bakex6/.fallback/queues",
+      "fallbackDescription": "File-based queue in ./queues/",
+      "operationCount": 0,
+      "warningsCount": 0,
+      "warnings": []
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": 30,
+  "timestamp": "2026-01-30T22:48:22.419Z",
+  "success": true,
+  "output": "Now let me check if we have the proper package.json configuration for Stripe in the web app:",
+  "usage": {
+    "inputTokens": 152172,
+    "outputTokens": 6369,
+    "totalTokens": 158541,
+    "cost": 0.5520510000000001
+  },
+  "duration": 86704,
+  "files": [],
+  "metadata": {}
+}

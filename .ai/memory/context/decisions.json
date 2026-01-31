@@ -1,0 +1,106 @@
+[
+  {
+    "title": "Project Complexity",
+    "rationale": "Detected as simple based on backend",
+    "category": "architecture",
+    "impact": "high",
+    "id": "1769805457739-m0kzjvf1f",
+    "timestamp": "2026-01-30T20:37:37.739Z"
+  },
+  {
+    "title": "Execution Phases",
+    "rationale": "Plan divided into 5 phases: setup, core, api, security, testing",
+    "category": "planning",
+    "impact": "medium",
+    "id": "1769805457740-mxlkaiz95",
+    "timestamp": "2026-01-30T20:37:37.740Z"
+  },
+  {
+    "title": "Project Complexity",
+    "rationale": "Detected as complex based on fullstack-monorepo",
+    "category": "architecture",
+    "impact": "high",
+    "id": "1769805500809-qq80lxtrs",
+    "timestamp": "2026-01-30T20:38:20.809Z"
+  },
+  {
+    "title": "Execution Phases",
+    "rationale": "Plan divided into 6 phases: setup, architecture, core, features, integration, testing",
+    "category": "planning",
+    "impact": "medium",
+    "id": "1769805500809-yrmsxiq9d",
+    "timestamp": "2026-01-30T20:38:20.809Z"
+  },
+  {
+    "title": "Tech Stack",
+    "rationale": "Using: PostgreSQL, Redis, SQLite, Prisma, Docker...",
+    "category": "technology",
+    "impact": "high",
+    "id": "1769805500810-518u0jgsg",
+    "timestamp": "2026-01-30T20:38:20.810Z"
+  },
+  {
+    "title": "Project Complexity",
+    "rationale": "Detected as complex based on fullstack-monorepo",
+    "category": "architecture",
+    "impact": "high",
+    "id": "1769805545795-egct5oxp6",
+    "timestamp": "2026-01-30T20:39:05.795Z"
+  },
+  {
+    "title": "Execution Phases",
+    "rationale": "Plan divided into 5 phases: setup, core, features, integration, testing",
+    "category": "planning",
+    "impact": "medium",
+    "id": "1769805545796-47uq1d7vf",
+    "timestamp": "2026-01-30T20:39:05.796Z"
+  },
+  {
+    "title": "Tech Stack",
+    "rationale": "Using: Fastify, NestJS, PostgreSQL, redis, Redis...",
+    "category": "technology",
+    "impact": "high",
+    "id": "1769805545796-7hs5eqegq",
+    "timestamp": "2026-01-30T20:39:05.796Z"
+  },
+  {
+    "title": "Project Complexity",
+    "rationale": "Detected as complex based on fullstack-monorepo",
+    "category": "architecture",
+    "impact": "high",
+    "id": "1769805594226-3x2t9agyu",
+    "timestamp": "2026-01-30T20:39:54.226Z"
+  },
+  {
+    "title": "Execution Phases",
+    "rationale": "Plan divided into 5 phases: setup, core, features, integration, testing",
+    "category": "planning",
+    "impact": "medium",
+    "id": "1769805594227-5vz89e1c9",
+    "timestamp": "2026-01-30T20:39:54.227Z"
+  },
+  {
+    "title": "Tech Stack",
+    "rationale": "Using: Next.js, nextjs, React, NestJS, nestjs...",
+    "category": "technology",
+    "impact": "high",
+    "id": "1769805594228-0i9gxmz7p",
+    "timestamp": "2026-01-30T20:39:54.228Z"
+  },
+  {
+    "title": "Project Complexity",
+    "rationale": "Detected as simple based on generic",
+    "category": "architecture",
+    "impact": "high",
+    "id": "1769805651104-brcepkckh",
+    "timestamp": "2026-01-30T20:40:51.104Z"
+  },
+  {
+    "title": "Execution Phases",
+    "rationale": "Plan divided into 5 phases: setup, core, features, integration, testing",
+    "category": "planning",
+    "impact": "medium",
+    "id": "1769805651105-xjmldeo5o",
+    "timestamp": "2026-01-30T20:40:51.105Z"
+  }
+]

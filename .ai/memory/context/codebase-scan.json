@@ -1,0 +1,31 @@
+{
+  "projectRoot": "/data/promptcore/cml1cgk1s0000n8xfg4bakex6",
+  "scannedAt": "2026-01-30T20:37:21.032Z",
+  "structure": {
+    "name": "cml1cgk1s0000n8xfg4bakex6",
+    "type": "directory",
+    "children": []
+  },
+  "techStack": {
+    "framework": null,
+    "language": null,
+    "styling": [],
+    "database": [],
+    "testing": [],
+    "buildTools": [],
+    "runtime": null,
+    "packageManager": null,
+    "monorepo": false
+  },
+  "dependencies": {
+    "production": {},
+    "development": {},
+    "peer": {}
+  },
+  "existingFiles": [],
+  "stats": {
+    "scanDuration": 2,
+    "totalFiles": 0,
+    "techStackDetected": true
+  }
+}

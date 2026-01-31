@@ -1,0 +1,15 @@
+{
+  "id": 11,
+  "timestamp": "2026-01-30T21:09:30.737Z",
+  "success": true,
+  "output": "Let me check what's in the UI components:",
+  "usage": {
+    "inputTokens": 82284,
+    "outputTokens": 1804,
+    "totalTokens": 84088,
+    "cost": 0.273912
+  },
+  "duration": 281292,
+  "files": [],
+  "metadata": {}
+}

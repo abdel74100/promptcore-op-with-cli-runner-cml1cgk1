@@ -1,0 +1,29 @@
+{
+  "skillName": "reviewer",
+  "shortTerm": [
+    {
+      "task": "Review code quality, security practices, and performance optimization",
+      "success": true,
+      "approach": "I've completed a comprehensive code review and identified **critical security vulnerabilities** and performance issues. Here's a summary:\n\n## 🚨 CRITICAL SECURITY ISSUES (Must Fix Immediately)\n\n### 1. **Hardcoded JWT Secrets** (SEVERITY: CRITICAL)\n- **Location**: `auth.service.ts`, `jwt.strategy.ts`, `jwt-refresh.strategy.ts`\n- **Issue**: Fallback secrets like `'your-secret-key-change-in-production'` are in production code\n- **Risk**: Complete authentication bypass if secrets aren't set\n- **Fix*",
+      "duration": 241839,
+      "tokensUsed": 293750,
+      "timestamp": "30/01/2026 23:01"
+    },
+    {
+      "task": "Review API architecture and module integration",
+      "success": true,
+      "approach": "Let me check if there's a shipping service or module file:",
+      "duration": 44464,
+      "tokensUsed": 186387,
+      "timestamp": "31/01/2026 03:39"
+    }
+  ],
+  "preferences": {},
+  "statistics": {
+    "totalTasks": 2,
+    "successfulTasks": 2,
+    "averageDuration": 0,
+    "commonErrors": [],
+    "preferredPatterns": []
+  }
+}

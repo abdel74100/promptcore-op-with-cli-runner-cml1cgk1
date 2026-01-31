@@ -1,0 +1,15 @@
+{
+  "id": 81,
+  "timestamp": "2026-01-31T04:23:17.732Z",
+  "success": true,
+  "output": "Let me check package.json to understand the test setup:",
+  "usage": {
+    "inputTokens": 272991,
+    "outputTokens": 34794,
+    "totalTokens": 307785,
+    "cost": 1.3408829999999998
+  },
+  "duration": 2359351,
+  "files": [],
+  "metadata": {}
+}

@@ -1,0 +1,15 @@
+{
+  "id": 10,
+  "timestamp": "2026-01-30T21:04:14.308Z",
+  "success": true,
+  "output": "Now let me create the NestJS modular structure:",
+  "usage": {
+    "inputTokens": 75653,
+    "outputTokens": 2738,
+    "totalTokens": 78391,
+    "cost": 0.268029
+  },
+  "duration": 48327,
+  "files": [],
+  "metadata": {}
+}

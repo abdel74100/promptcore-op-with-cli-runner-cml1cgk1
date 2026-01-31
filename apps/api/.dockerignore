@@ -1,0 +1,16 @@
+node_modules
+npm-debug.log
+dist
+.git
+.gitignore
+.dockerignore
+Dockerfile
+.env
+.env.local
+*.md
+coverage
+.vscode
+.idea
+*.log
+uploads
+.fallback

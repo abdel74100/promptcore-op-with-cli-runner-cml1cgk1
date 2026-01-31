@@ -1,0 +1,32 @@
+{
+  "name": "@ecommerce/database",
+  "version": "1.0.0",
+  "description": "Database models and Prisma client",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc && prisma generate",
+    "dev": "tsc --watch",
+    "type-check": "tsc --noEmit",
+    "clean": "rm -rf dist",
+    "prisma:generate": "prisma generate",
+    "prisma:studio": "prisma studio",
+    "prisma:push": "prisma db push",
+    "prisma:migrate": "prisma migrate dev"
+  },
+  "keywords": [
+    "database",
+    "prisma",
+    "orm"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@prisma/client": "^5.22.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.19.30",
+    "prisma": "^5.22.0",
+    "typescript": "^5.3.3"
+  }
+}

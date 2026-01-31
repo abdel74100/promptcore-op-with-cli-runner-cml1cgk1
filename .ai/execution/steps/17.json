@@ -1,0 +1,15 @@
+{
+  "id": 17,
+  "timestamp": "2026-01-30T21:30:19.479Z",
+  "success": true,
+  "output": "Now let me create a comprehensive example controller to demonstrate how to use these guards:",
+  "usage": {
+    "inputTokens": 86138,
+    "outputTokens": 2857,
+    "totalTokens": 88995,
+    "cost": 0.301269
+  },
+  "duration": 44445,
+  "files": [],
+  "metadata": {}
+}

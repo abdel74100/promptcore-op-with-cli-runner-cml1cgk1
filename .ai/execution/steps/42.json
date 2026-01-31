@@ -1,0 +1,15 @@
+{
+  "id": 42,
+  "timestamp": "2026-01-30T23:31:09.177Z",
+  "success": true,
+  "output": "Now let me update the guard index to export all guards:",
+  "usage": {
+    "inputTokens": 225725,
+    "outputTokens": 7759,
+    "totalTokens": 233484,
+    "cost": 0.79356
+  },
+  "duration": 119643,
+  "files": [],
+  "metadata": {}
+}

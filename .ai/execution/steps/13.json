@@ -1,0 +1,15 @@
+{
+  "id": 13,
+  "timestamp": "2026-01-30T21:17:09.344Z",
+  "success": true,
+  "output": "Let me create seed data and migration utilities:",
+  "usage": {
+    "inputTokens": 134636,
+    "outputTokens": 14516,
+    "totalTokens": 149152,
+    "cost": 0.6216480000000001
+  },
+  "duration": 190052,
+  "files": [],
+  "metadata": {}
+}

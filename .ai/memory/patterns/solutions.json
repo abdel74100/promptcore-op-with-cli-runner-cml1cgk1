@@ -1,0 +1,38 @@
+[
+  {
+    "id": "1769834742608-jwj2ny5he",
+    "trigger": "developer-core",
+    "description": "Now let me update the auth controller to pass request information for token rotation tracking:",
+    "successRate": 1,
+    "timesUsed": 18,
+    "skill": "developer",
+    "createdAt": "2026-01-31T04:45:42.608Z"
+  },
+  {
+    "id": "1769834742608-8u9fexbql",
+    "trigger": "fixer-fixer",
+    "description": "The installation is being killed. Let me try installing packages one at a time, starting with the sh",
+    "successRate": 1,
+    "timesUsed": 25,
+    "skill": "fixer",
+    "createdAt": "2026-01-31T04:45:42.608Z"
+  },
+  {
+    "id": "1769834742608-6dd06qud3",
+    "trigger": "tester-core",
+    "description": "Let me check the API package.json for testing setup:",
+    "successRate": 1,
+    "timesUsed": 3,
+    "skill": "tester",
+    "createdAt": "2026-01-31T04:45:42.608Z"
+  },
+  {
+    "id": "1769834742608-t7t9mxlku",
+    "trigger": "developer-integration",
+    "description": "Now let me create SASS variables and mixins files:",
+    "successRate": 1,
+    "timesUsed": 3,
+    "skill": "developer",
+    "createdAt": "2026-01-31T04:45:42.608Z"
+  }
+]

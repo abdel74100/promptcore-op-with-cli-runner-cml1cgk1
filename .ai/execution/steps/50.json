@@ -1,0 +1,15 @@
+{
+  "id": 50,
+  "timestamp": "2026-01-31T00:13:56.529Z",
+  "success": true,
+  "output": "Let me check the order workflow to see how emails are currently being handled:",
+  "usage": {
+    "inputTokens": 95707,
+    "outputTokens": 1877,
+    "totalTokens": 97584,
+    "cost": 0.315276
+  },
+  "duration": 99260,
+  "files": [],
+  "metadata": {}
+}

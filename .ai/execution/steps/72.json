@@ -1,0 +1,15 @@
+{
+  "id": 72,
+  "timestamp": "2026-01-31T02:33:12.862Z",
+  "success": true,
+  "output": "Let me check what's actually exported from the dto index:",
+  "usage": {
+    "inputTokens": 195099,
+    "outputTokens": 2062,
+    "totalTokens": 197161,
+    "cost": 0.6162270000000001
+  },
+  "duration": 49599,
+  "files": [],
+  "metadata": {}
+}

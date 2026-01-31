@@ -1,0 +1,15 @@
+{
+  "id": 64,
+  "timestamp": "2026-01-31T02:00:15.165Z",
+  "success": true,
+  "output": "Let me use grep to find the getDashboard method:",
+  "usage": {
+    "inputTokens": 176985,
+    "outputTokens": 1552,
+    "totalTokens": 178537,
+    "cost": 0.554235
+  },
+  "duration": 191534,
+  "files": [],
+  "metadata": {}
+}

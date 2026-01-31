@@ -1,0 +1,12 @@
+[
+  {
+    "id": "1769809545552-tosyr2fq2",
+    "trigger": "Step did not complete successfully",
+    "category": "developer",
+    "severity": "medium",
+    "solutions": [],
+    "timesEncountered": 7,
+    "firstSeen": "2026-01-30T21:45:45.552Z",
+    "lastSeen": "2026-01-31T03:39:01.978Z"
+  }
+]

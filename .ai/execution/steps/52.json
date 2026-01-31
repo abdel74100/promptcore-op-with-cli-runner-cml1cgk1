@@ -1,0 +1,15 @@
+{
+  "id": 52,
+  "timestamp": "2026-01-31T00:17:26.191Z",
+  "success": true,
+  "output": "Let me list the actual files in the queues directory:",
+  "usage": {
+    "inputTokens": 107117,
+    "outputTokens": 2212,
+    "totalTokens": 109329,
+    "cost": 0.35453100000000004
+  },
+  "duration": 51447,
+  "files": [],
+  "metadata": {}
+}

@@ -1,0 +1,15 @@
+{
+  "id": 21,
+  "timestamp": "2026-01-30T22:06:17.374Z",
+  "success": true,
+  "output": "Let me use npm instead to run the build:",
+  "usage": {
+    "inputTokens": 228455,
+    "outputTokens": 12295,
+    "totalTokens": 240750,
+    "cost": 0.86979
+  },
+  "duration": 345316,
+  "files": [],
+  "metadata": {}
+}

@@ -1,0 +1,15 @@
+{
+  "id": 73,
+  "timestamp": "2026-01-31T02:39:12.412Z",
+  "success": true,
+  "output": "Let me check the payments module to understand the payment structure:",
+  "usage": {
+    "inputTokens": 84443,
+    "outputTokens": 962,
+    "totalTokens": 85405,
+    "cost": 0.26775899999999997
+  },
+  "duration": 143042,
+  "files": [],
+  "metadata": {}
+}

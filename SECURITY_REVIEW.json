@@ -1,0 +1,237 @@
+{
+  "review_date": "2026-01-30",
+  "severity_levels": {
+    "CRITICAL": "Immediate action required - security vulnerabilities",
+    "HIGH": "Should be fixed before production",
+    "MEDIUM": "Should be addressed soon",
+    "LOW": "Nice to have improvements"
+  },
+  "findings": [
+    {
+      "id": "SEC-001",
+      "severity": "CRITICAL",
+      "category": "Security",
+      "title": "Hardcoded JWT Secrets with Insecure Defaults",
+      "description": "Multiple files use hardcoded JWT secrets as fallback values. If environment variables are not set, the application will use predictable secrets.",
+      "locations": [
+        "apps/api/src/auth/auth.module.ts:18",
+        "apps/api/src/auth/strategies/jwt.strategy.ts:16",
+        "apps/api/src/auth/strategies/jwt-refresh.strategy.ts:16",
+        "apps/api/src/auth/auth.service.ts:444",
+        "apps/api/src/auth/auth.service.ts:457"
+      ],
+      "impact": "Attackers can forge JWT tokens and gain unauthorized access to any account",
+      "recommendation": "Remove hardcoded fallbacks. Application should fail to start if JWT_SECRET or JWT_REFRESH_SECRET are not set in production.",
+      "code_fix": {
+        "file": "apps/api/src/auth/auth.module.ts",
+        "before": "secret: configService.get<string>('JWT_SECRET') || 'your-secret-key-change-in-production'",
+        "after": "secret: configService.getOrThrow<string>('JWT_SECRET')"
+      }
+    },
+    {
+      "id": "SEC-002",
+      "severity": "CRITICAL",
+      "category": "Security",
+      "title": "Missing Rate Limiting on Authentication Endpoints",
+      "description": "No rate limiting detected on login, register, or password reset endpoints. This allows brute-force attacks and credential stuffing.",
+      "locations": [
+        "apps/api/src/auth/auth.controller.ts",
+        "apps/api/src/auth/auth.service.ts:117"
+      ],
+      "impact": "Attackers can perform unlimited login attempts, brute-force passwords, or abuse password reset functionality",
+      "recommendation": "Implement rate limiting with exponential backoff. Track failed login attempts per IP and per user. Add CAPTCHA after 3 failed attempts."
+    },
+    {
+      "id": "SEC-003",
+      "severity": "CRITICAL",
+      "category": "Security",
+      "title": "SQL Injection Risk via Raw Query",
+      "description": "Direct use of $queryRaw without proper parameterization could allow SQL injection if used elsewhere in codebase.",
+      "locations": [
+        "apps/api/src/prisma/prisma.service.ts:37"
+      ],
+      "impact": "Database compromise, data theft, or data destruction",
+      "recommendation": "Use Prisma's query builder methods instead of raw queries. If raw queries are necessary, always use parameterized queries with $queryRaw`SELECT 1`."
+    },
+    {
+      "id": "SEC-004",
+      "severity": "CRITICAL",
+      "category": "Security",
+      "title": "Insecure Direct Object Reference (IDOR) in Orders",
+      "description": "Order access control relies on userId matching, but there's potential for IDOR if vendor role checks are bypassed.",
+      "locations": [
+        "apps/api/src/orders/orders.service.ts"
+      ],
+      "impact": "Users could access other users' order information",
+      "recommendation": "Add explicit authorization checks for all order operations. Use guards to verify user owns the resource before any database query."
+    },
+    {
+      "id": "SEC-005",
+      "severity": "HIGH",
+      "category": "Security",
+      "title": "Missing Input Validation on File Uploads",
+      "description": "No file type validation, size limits, or sanitization detected for vendor document uploads.",
+      "locations": [
+        "apps/api/src/vendors/services/document-upload.service.ts:9"
+      ],
+      "impact": "Malicious file uploads (web shells, malware) could compromise server",
+      "recommendation": "Validate file types using magic bytes (not extensions). Set strict size limits. Scan files with antivirus. Store files outside web root."
+    },
+    {
+      "id": "SEC-006",
+      "severity": "HIGH",
+      "category": "Security",
+      "title": "Timing Attack Vulnerability in Password Reset",
+      "description": "Password reset returns different response times when email exists vs doesn't exist, allowing user enumeration.",
+      "locations": [
+        "apps/api/src/auth/auth.service.ts:248"
+      ],
+      "impact": "Attackers can enumerate valid email addresses",
+      "recommendation": "Always perform full operation (hash generation) even for non-existent users. Return same message and timing for all cases."
+    },
+    {
+      "id": "SEC-007",
+      "severity": "HIGH",
+      "category": "Security",
+      "title": "Insufficient Password Policy Enforcement",
+      "description": "Password complexity requirements are not enforced in the RegisterDto or ResetPasswordDto validators.",
+      "locations": [
+        "apps/api/src/auth/dto/register.dto.ts",
+        "apps/api/src/auth/dto/reset-password.dto.ts"
+      ],
+      "impact": "Weak passwords increase risk of account compromise",
+      "recommendation": "Enforce minimum 12 characters, require uppercase, lowercase, numbers, and special characters. Check against common password lists."
+    },
+    {
+      "id": "SEC-008",
+      "severity": "HIGH",
+      "category": "Security",
+      "title": "Missing CSRF Protection",
+      "description": "No CSRF token validation detected for state-changing operations. Cookie-based auth is vulnerable to CSRF.",
+      "locations": [
+        "apps/web/src/middleware.ts"
+      ],
+      "impact": "Attackers can perform unauthorized actions on behalf of authenticated users",
+      "recommendation": "Implement CSRF tokens for all POST/PUT/DELETE operations. Use SameSite=Strict cookies."
+    },
+    {
+      "id": "PERF-001",
+      "severity": "HIGH",
+      "category": "Performance",
+      "title": "N+1 Query Problem in Order Creation",
+      "description": "Order creation performs multiple database queries in loops instead of batch operations.",
+      "locations": [
+        "apps/api/src/orders/orders.service.ts"
+      ],
+      "impact": "Slow order processing, poor scalability, database overload under high traffic",
+      "recommendation": "Use bulk operations: updateMany for stock updates, createMany for order items. Batch all updates into single transaction."
+    },
+    {
+      "id": "PERF-002",
+      "severity": "HIGH",
+      "category": "Performance",
+      "title": "Missing Database Indexes",
+      "description": "Frequent queries on non-indexed fields will cause table scans.",
+      "locations": [
+        "packages/database/prisma/schema.prisma"
+      ],
+      "impact": "Slow query performance, especially as data grows",
+      "recommendation": "Add composite indexes: (userId, status) on orders, (vendorId, status) on products, (email, status) on users. Analyze query patterns."
+    },
+    {
+      "id": "CODE-001",
+      "severity": "MEDIUM",
+      "category": "Code Quality",
+      "title": "Unsafe JSON Parsing Without Error Handling",
+      "description": "JSON.parse used without try-catch blocks in multiple locations.",
+      "locations": [
+        "apps/api/src/payments/stripe.service.ts:83",
+        "apps/api/src/payments/stripe.service.ts:125"
+      ],
+      "impact": "Application crashes on malformed JSON",
+      "recommendation": "Wrap all JSON.parse calls in try-catch. Validate JSON structure with zod before parsing."
+    },
+    {
+      "id": "CODE-002",
+      "severity": "MEDIUM",
+      "category": "Code Quality",
+      "title": "Missing Environment Variable Validation",
+      "description": "No validation that required environment variables are set at startup.",
+      "locations": [
+        "apps/api/src/main.ts",
+        "apps/web/src/lib/env.ts"
+      ],
+      "impact": "Application runs with undefined configuration, causing runtime errors",
+      "recommendation": "Create env validation schema with zod. Validate all required vars at startup. Fail fast if missing."
+    },
+    {
+      "id": "CODE-003",
+      "severity": "MEDIUM",
+      "category": "Code Quality",
+      "title": "Inconsistent Error Handling",
+      "description": "Some services catch and rethrow generic errors, hiding root cause.",
+      "locations": [
+        "apps/api/src/auth/auth.service.ts"
+      ],
+      "impact": "Difficult debugging, poor error messages for clients",
+      "recommendation": "Use custom exception classes. Don't catch-and-rethrow generic exceptions. Log original errors before transforming."
+    },
+    {
+      "id": "SEC-009",
+      "severity": "MEDIUM",
+      "category": "Security",
+      "title": "Sensitive Data in Logs",
+      "description": "User data and tokens may be logged, exposing sensitive information.",
+      "locations": [
+        "apps/api/src/auth/auth.service.ts"
+      ],
+      "impact": "Credentials or PII exposed in log files",
+      "recommendation": "Sanitize logs. Never log passwords, tokens, or PII. Use structured logging with field filtering."
+    },
+    {
+      "id": "SEC-010",
+      "severity": "MEDIUM",
+      "category": "Security",
+      "title": "Missing HTTP Security Headers",
+      "description": "Missing important security headers like Content-Security-Policy, X-XSS-Protection.",
+      "locations": [
+        "apps/web/src/middleware.ts"
+      ],
+      "impact": "Increased XSS and clickjacking vulnerability",
+      "recommendation": "Add CSP header, X-XSS-Protection, and strengthen existing headers. Use helmet.js or Next.js security headers config."
+    }
+  ],
+  "summary": {
+    "total_issues": 15,
+    "critical": 4,
+    "high": 6,
+    "medium": 5,
+    "low": 0,
+    "categories": {
+      "Security": 10,
+      "Performance": 2,
+      "Code Quality": 3
+    }
+  },
+  "priority_fixes": [
+    "SEC-001: Replace hardcoded JWT secrets - IMMEDIATE",
+    "SEC-002: Add rate limiting to auth endpoints - IMMEDIATE",
+    "SEC-003: Eliminate SQL injection risks - IMMEDIATE",
+    "SEC-004: Fix IDOR vulnerabilities - IMMEDIATE",
+    "SEC-005: Validate file uploads - Before launch",
+    "PERF-001: Fix N+1 queries - Before launch",
+    "CODE-002: Validate environment variables - Before launch"
+  ],
+  "recommended_actions": [
+    "1. Conduct security audit of all authentication and authorization code",
+    "2. Implement comprehensive input validation across all endpoints",
+    "3. Add integration tests for security controls",
+    "4. Set up monitoring for failed login attempts and suspicious activity",
+    "5. Enable database query logging in development to identify N+1 queries",
+    "6. Create environment variable validation schema",
+    "7. Add SAST (Static Application Security Testing) to CI/CD pipeline",
+    "8. Implement security headers middleware",
+    "9. Add rate limiting middleware globally",
+    "10. Review and update all third-party dependencies for known vulnerabilities"
+  ]
+}

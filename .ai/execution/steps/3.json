@@ -1,0 +1,15 @@
+{
+  "id": 3,
+  "timestamp": "2026-01-30T20:47:54.980Z",
+  "success": true,
+  "output": "Now let me update the config to include more middleware-related settings:",
+  "usage": {
+    "inputTokens": 54938,
+    "outputTokens": 3856,
+    "totalTokens": 58794,
+    "cost": 0.22265400000000002
+  },
+  "duration": 59944,
+  "files": [],
+  "metadata": {}
+}

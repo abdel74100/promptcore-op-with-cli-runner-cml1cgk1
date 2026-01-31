@@ -1,0 +1,15 @@
+{
+  "id": 38,
+  "timestamp": "2026-01-30T23:20:05.262Z",
+  "success": true,
+  "output": "Now let me create additional Swagger DTOs for common response types:",
+  "usage": {
+    "inputTokens": 129927,
+    "outputTokens": 7169,
+    "totalTokens": 137096,
+    "cost": 0.49731600000000004
+  },
+  "duration": 105048,
+  "files": [],
+  "metadata": {}
+}

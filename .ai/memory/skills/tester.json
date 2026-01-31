@@ -1,0 +1,69 @@
+{
+  "skillName": "tester",
+  "shortTerm": [
+    {
+      "task": "Write unit tests for core services (auth, orders, payments)",
+      "success": true,
+      "approach": "Now let me write comprehensive unit tests for the three core services:",
+      "duration": 49800,
+      "tokensUsed": 164450,
+      "timestamp": "30/01/2026 22:49"
+    },
+    {
+      "task": "Create E2E tests for critical user flows (register, browse, purchase)",
+      "success": true,
+      "approach": "Now let me create a fixture file for better test organization and reusability:",
+      "duration": 402342,
+      "tokensUsed": 194413,
+      "timestamp": "30/01/2026 22:57"
+    },
+    {
+      "task": "Write E2E tests for auth endpoints with Supertest",
+      "success": true,
+      "approach": "Let me use npm to run the test from the apps/api directory:",
+      "duration": 176865,
+      "tokensUsed": 273355,
+      "timestamp": "31/01/2026 00:46"
+    },
+    {
+      "task": "Write unit tests for orders service with mocked dependencies",
+      "success": true,
+      "approach": "Let me read the service file in chunks to understand all methods:",
+      "duration": 831243,
+      "tokensUsed": 261784,
+      "timestamp": "31/01/2026 01:36"
+    },
+    {
+      "task": "Write unit tests for AuthModule and UsersModule",
+      "success": true,
+      "approach": "Let me check the API package.json for testing setup:",
+      "duration": 35256,
+      "tokensUsed": 90065,
+      "timestamp": "31/01/2026 03:41"
+    },
+    {
+      "task": "Write integration tests for checkout and orders flow",
+      "success": true,
+      "approach": "Let me check package.json to understand the test setup:",
+      "duration": 2359351,
+      "tokensUsed": 307785,
+      "timestamp": "31/01/2026 04:21"
+    },
+    {
+      "task": "Write API endpoint tests with Supertest",
+      "success": true,
+      "approach": "Let me check the API package.json for test scripts:",
+      "duration": 781529,
+      "tokensUsed": 311727,
+      "timestamp": "31/01/2026 04:36"
+    }
+  ],
+  "preferences": {},
+  "statistics": {
+    "totalTasks": 7,
+    "successfulTasks": 7,
+    "averageDuration": 0,
+    "commonErrors": [],
+    "preferredPatterns": []
+  }
+}

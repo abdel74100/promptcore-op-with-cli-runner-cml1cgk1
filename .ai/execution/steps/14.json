@@ -1,0 +1,15 @@
+{
+  "id": 14,
+  "timestamp": "2026-01-30T21:20:28.990Z",
+  "success": true,
+  "output": "Let me check if the schema file is complete by looking at the file size and attempting to read specific line ranges:",
+  "usage": {
+    "inputTokens": 141144,
+    "outputTokens": 3690,
+    "totalTokens": 144834,
+    "cost": 0.47878200000000004
+  },
+  "duration": 143108,
+  "files": [],
+  "metadata": {}
+}
